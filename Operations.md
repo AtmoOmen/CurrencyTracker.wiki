@@ -18,3 +18,5 @@ When the windows is foucused, you can use your Mouse Scroll Wheel to fast scroll
 ## Copy the Text of a Cell
 
 You could just simply Right-Clicking the cell.
+
+![Copy](https://github.com/AtmoOmen/CurrencyTracker/assets/110901588/33b77f2b-84d0-46bb-a563-23e79e3d683a)
