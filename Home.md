@@ -1,5 +1,4 @@
 ![](https://raw.githubusercontent.com/AtmoOmen/CurrencyTracker/master/Assets/icon.png)
-## Currency Tracker Wiki
 
 This wiki is still in dev, and may add new content/pages when new updates release.
 
