@@ -56,7 +56,7 @@ This wiki is still in dev, and may add new content/pages when new updates releas
 
   Click to open a new **popup**.
 
-  This contains some ways to contact me, [[Discord Thread](https://discord.com/channels/581875019861328007/1019646133305344090/threads/1163039624957010021)](https://discord.com/channels/581875019861328007/1019646133305344090/threads/1163039624957010021), [[GitHub](https://github.com/AtmoOmen/CurrencyTracker/issues)](https://github.com/AtmoOmen/CurrencyTracker/issues) and [[QQ 频道](https://pd.qq.com/s/fttirpnql)](https://pd.qq.com/s/fttirpnql).
+  This contains some ways to contact me, [Discord Thread](https://discord.com/channels/581875019861328007/1019646133305344090/threads/1163039624957010021), [GitHub](https://github.com/AtmoOmen/CurrencyTracker/issues) and [QQ 频道](https://pd.qq.com/s/fttirpnql).
 
 - Languages
 
