@@ -6,7 +6,9 @@ This wiki is still in dev, and may add new content/pages when new updates releas
 
 ![image](https://github.com/AtmoOmen/CurrencyTracker/assets/110901588/877a8fe9-189d-4f68-a227-d6c9b72542fa)
 
-## Record Options
+## General Features
+
+### Record Options
 
 ![image](https://github.com/AtmoOmen/CurrencyTracker/assets/110901588/33edca5a-a6c9-4ec3-b81b-ccefc1b1ce10)
 
@@ -34,7 +36,7 @@ This wiki is still in dev, and may add new content/pages when new updates releas
 
   This contains features to Manual Back and Auto Backup all the data files under current/all characters.
 
-## Others
+### Others
 
 - Data Folder
 
